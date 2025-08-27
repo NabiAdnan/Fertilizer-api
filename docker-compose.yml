@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  fertilizer-api:
+    build: .
+    container_name: fertilizer-microservice
+    ports:
+      - "5005:5005"
+    restart: always
